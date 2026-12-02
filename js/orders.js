@@ -1,5 +1,5 @@
-export const WHATSAPP_NUMBER = "2347041142662";
-export const INSTAGRAM_PROFILE = "https://www.instagram.com/raymond_iorliam/";
+export const WHATSAPP_NUMBER = "2348037702907";
+export const INSTAGRAM_PROFILE = "https://www.instagram.com/risas_kiddies/";
 
 function moneyNGN(value) {
   return new Intl.NumberFormat("en-NG", { style: "currency", currency: "NGN", maximumFractionDigits: 0 }).format(value);
